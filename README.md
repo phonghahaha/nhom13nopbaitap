@@ -87,6 +87,11 @@ src/
 
 | STT | Họ và tên           | MSSV       | Github  |
 | :-: | ---------           | :---:      | ------- |
-| 1   | Phan Thị Khánh băng | 2280618261 |  |
-| 2   | Dương Thanh Phong   | 2280602344 |  |
+| 1   | Phan Thị Khánh băng | 2280618261 | https://github.com/Bangptk
+| 2   | Dương Thanh Phong   | 2280602344 | https://github.com/phonghahaha
 | 3   | Vũ Đức Huân         | 2287700028 | https://github.com/Huanvu04 |
+| 3   | Đặng Hưng Phát      | 2287700028 | https://github.com/DangHungPhat |
+| 3   | Trần Văn Quân       | 2280602623 | https://github.com/quanqklasd123 |
+| 3   | Hồ Thái Phong       | 2280602350 |  |
+| 3   | Phạm Huỳnh Tài      | 2280602817 | https://github.com/taipham-web |
+
